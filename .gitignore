@@ -1,0 +1,31 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# Variables de entorno y configuracion local
+.env
+.env.*
+!.env.example
+*.local
+application-local.properties
+
+# Dependencias y compilados
+node_modules/
+dist/
+build/
+target/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Postman (archivos locales del cliente)
+.postman/
